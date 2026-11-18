@@ -12,6 +12,10 @@
 
 Xue Sha, Xue Dou, Luping Ma, Qingtao Qiu, Zhenkai Li, Tengxiang Li, Yongbin Cui, Huazhong Shu, Yong Yin. "Prediction of tumor regression grading in rectal cancer neoadjuvant chemoradiotherapy: a habitat radiomics analysis of imaging biomarker". *BMC Medical Imaging* 26, article 308 (2026). DOI: [10.1186/s12880-026-02397-x](https://doi.org/10.1186/s12880-026-02397-x). Europe PMC: [PMC13289560](https://europepmc.org/article/PMC/PMC13289560).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in Supplementary Material 2 (`12880_2026_2397_MOESM2_ESM.xlsx`, SHA-256 `47a9510ea621d20a50b0d37b679970beceff2748ff8df1277b16412cb0a34441`), which has three sheets:
@@ -168,7 +172,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "This work was supported by the Youth Foundation of the National Natural Science Foundation of China (grant No. 12305394), Natural Science Foundation of China (grant No. 12275162), Taishan Scholars Project of Shandong Province (grant No. ts201712098) and the Youth Fund of Shandong First Medical University (grant No. 342613)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
